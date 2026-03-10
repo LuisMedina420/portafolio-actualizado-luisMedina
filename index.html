@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles/main.less">
+  <title>portafolio_actualizado</title>
+</head>
+
+<body>
+  <header>
+    <h1>Mi Portafolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#bio">Biografía</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inicio">
+
+    <section id="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h2>Luis Medina</h2>
+          <p>Estudiante de Ingeniería en Sistemas</p>
+          <a href="#contact">Contáctame</a>
+        </div>
+
+        <div class="hero-image">
+          <img src="./img/foto_perfil_formal.jpeg" alt="Foto de perfil">
+        </div>
+      </div>
+    </section>
+
+    <section id="bio">
+      <div class="card">
+        <h2>Sobre mí</h2>
+        <p>
+          Soy estudiante de Ingeniería en Sistemas con interés en el desarrollo de software, bases de datos y soluciones
+          tecnológicas orientadas a la eficiencia de procesos. Me apasiona aprender nuevas herramientas, resolver
+          problemas mediante programación y aplicar buenas prácticas en el diseño de sistemas.
+
+          Actualmente curso el cuarto año de la carrera, donde he fortalecido mis conocimientos en desarrollo web,
+          programación orientada a objetos y gestión de bases de datos. Me encuentro en constante aprendizaje para
+          mejorar mis habilidades técnicas y profesionales.
+
+          Poseo experiencia académica en el desarrollo de aplicaciones de escritorio y sistemas web, participando en
+          proyectos que integran diseño de interfaces, lógica de negocio y manejo de datos. Me caracterizo por ser
+          responsable, analítico y comprometido con la calidad del trabajo.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects">
+    <h2>Proyectos</h2>
+
+    <div class="projects-grid">
+
+        <article class="project-card">
+            <h3>Sistema de Gestión Clínica</h3>
+            <p>
+                Aplicación de escritorio para la administración de pacientes,
+                médicos y citas. Incluye autenticación por roles y conexión
+                a base de datos.
+            </p>
+            <div class="tags">
+                <span>Java</span>
+                <span>MySQL</span>
+                <span>Swing</span>
+            </div>
+            <a href="#" class="btn">Ver proyecto</a>
+        </article>
+
+        <article class="project-card">
+            <h3>Dashboard de Ventas</h3>
+            <p>
+                Panel interactivo para análisis de ventas por región y producto,
+                con visualización de métricas clave para la toma de decisiones.
+            </p>
+            <div class="tags">
+                <span>Power BI</span>
+                <span>SQL Server</span>
+                <span>Data Analytics</span>
+            </div>
+            <a href="#" class="btn">Ver proyecto</a>
+        </article>
+
+        <article class="project-card">
+            <h3>Portal Web Académico</h3>
+            <p>
+                Sitio web responsivo para gestión de información académica,
+                formularios de contacto y secciones informativas.
+            </p>
+            <div class="tags">
+                <span>HTML</span>
+                <span>LESS</span>
+                <span>Vite</span>
+            </div>
+            <a href="#" class="btn">Ver proyecto</a>
+        </article>
+
+    </div>
+</section>
+
+    <section id="contact">
+      <form>
+        <div class="field">
+          <label>Nombre</label>
+          <input type="text" placeholder="Tu nombre">
+        </div>
+
+        <div class="field">
+          <label>Correo electrónico</label>
+          <input type="email" placeholder="correo@ejemplo.com">
+        </div>
+
+        <div class="field">
+          <label>Mensaje</label>
+          <textarea placeholder="Escribe tu mensaje"></textarea>
+        </div>
+
+        <div class="field-actions">
+          <button type="submit">Enviar</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <div>© 2026 Luis Medina - Portafolio Personal</div>
+  </footer>
+
+</body>
+
+</html>
